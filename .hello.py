@@ -1,0 +1,1 @@
+def hello():	print ("Hello .py")			if __name__ =="__main__":	hello()
