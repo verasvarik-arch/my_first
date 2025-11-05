@@ -1,1 +1,1 @@
-def hello():	print ("Hello .py")    print ("Hello2 .py")	def bar(a):    return a+2    	if __name__ =="__main__":	hello()
+def hello():	print ("Hello .py")    print ("Hello2 .py")	#====def bar(a):    return a+2    	if __name__ =="__main__":	hello()
